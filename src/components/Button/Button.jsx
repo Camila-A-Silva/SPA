@@ -1,9 +1,21 @@
+import styles from './button.module.css'
+import Swal from 'sweetalert2'
 
-import styles from '../Button/button.module.css'
+function Button({type='button', text='', onClick}){
 
-function Button(){
+   const sweet = (texto) => {
     return(
-        <button className={styles.customButton}>Teste</button>
+        Swal.fire({
+        title: 'Sucesso!',
+        text: texto,
+        icon: 'sucess',
+        confirmButtonText: 'Cool'
+    })
+)
+   }
+
+    return(
+        <button type='type' onClick={onClick} className={styles.customButton} >{text}</button>
     )
 }
 

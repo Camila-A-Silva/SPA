@@ -1,6 +1,9 @@
-import styles from "../Login/formularioLogin.module.css"
+import Button from "../Button/Button"
+import styles from "./formularioLogin.module.css"
+import Swal from "sweetalert2"
 
 function Login(){
+
     return(
         <div className={styles.login}>
             <p>Email</p>
@@ -9,5 +12,6 @@ function Login(){
             <input type="password" placeholder="Digite sua senha" />
         </div>
     )
+    
 }
 export default Login

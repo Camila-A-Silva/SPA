@@ -12,7 +12,8 @@ function App(){
     
     <Header/>
     <Login/>
-    <Button/>
+    <Button texto={'enviar'} />
+    <Button texto={'enviar'} />
    
     </>
     );
